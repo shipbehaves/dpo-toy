@@ -4,3 +4,5 @@ __pycache__/
 out/
 .env
 hf_cache/
+setup.log
+run.log
